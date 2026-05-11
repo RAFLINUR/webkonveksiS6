@@ -1,0 +1,226 @@
+```html
+{% extends "layout.html" %}
+
+{% block title %}
+Order - WebKonveksi
+{% endblock %}
+
+{% block content %}
+
+<section class="py-5">
+
+    <div class="container">
+
+        <!-- Heading -->
+        <div class="text-center mb-5">
+
+            <h1 class="fw-bold">
+                Form Pemesanan
+            </h1>
+
+            <p class="text-secondary">
+                Isi form di bawah untuk melakukan pemesanan konveksi custom.
+            </p>
+
+        </div>
+
+        <!-- Form -->
+        <div class="row justify-content-center">
+
+            <div class="col-lg-8">
+
+                <div class="custom-card">
+
+                    <form action="/order" method="POST" enctype="multipart/form-data">
+
+                        <!-- Nama -->
+                        <div class="mb-4">
+
+                            <label class="form-label fw-semibold">
+                                Nama Customer
+                            </label>
+
+                            <input type="text"
+                                   name="nama"
+                                   class="form-control form-control-lg"
+                                   placeholder="Masukkan nama lengkap"
+                                   required>
+
+                        </div>
+
+                        <!-- Nomor HP -->
+                        <div class="mb-4">
+
+                            <label class="form-label fw-semibold">
+                                Nomor WhatsApp
+                            </label>
+
+                            <input type="text"
+                                   name="whatsapp"
+                                   class="form-control form-control-lg"
+                                   placeholder="08xxxxxxxxxx"
+                                   required>
+
+                        </div>
+
+                        <!-- Produk -->
+                        <div class="mb-4">
+
+                            <label class="form-label fw-semibold">
+                                Pilih Produk
+                            </label>
+
+                            <select name="produk"
+                                    class="form-select form-select-lg"
+                                    required>
+
+                                <option value="">
+                                    -- Pilih Produk --
+                                </option>
+
+                                <option value="Kaos Sablon">
+                                    Kaos Sablon
+                                </option>
+
+                                <option value="Totebag">
+                                    Totebag
+                                </option>
+
+                                <option value="Polo Bordir">
+                                    Polo Bordir
+                                </option>
+
+                                <option value="ID Card + Lanyard">
+                                    ID Card + Lanyard
+                                </option>
+
+                            </select>
+
+                        </div>
+
+                        <!-- Jumlah -->
+                        <div class="mb-4">
+
+                            <label class="form-label fw-semibold">
+                                Jumlah Pesanan
+                            </label>
+
+                            <input type="number"
+                                   name="jumlah"
+                                   class="form-control form-control-lg"
+                                   placeholder="Contoh: 24"
+                                   required>
+
+                        </div>
+
+                        <!-- Ukuran -->
+                        <div class="mb-4">
+
+                            <label class="form-label fw-semibold">
+                                Ukuran
+                            </label>
+
+                            <select name="ukuran"
+                                    class="form-select form-select-lg">
+
+                                <option value="S">
+                                    S
+                                </option>
+
+                                <option value="M">
+                                    M
+                                </option>
+
+                                <option value="L">
+                                    L
+                                </option>
+
+                                <option value="XL">
+                                    XL
+                                </option>
+
+                                <option value="XXL">
+                                    XXL
+                                </option>
+
+                            </select>
+
+                        </div>
+
+                        <!-- Upload -->
+                        <div class="mb-4">
+
+                            <label class="form-label fw-semibold">
+                                Upload Desain
+                            </label>
+
+                            <input type="file"
+                                name="desain"
+                                accept=".png,.jpg,.jpeg,.pdf"
+                                class="form-control form-control-lg">
+
+                            <small class="text-secondary">
+                                Format: PNG, JPG, PDF
+                            </small>
+
+                        </div>
+
+                        <!-- Catatan -->
+                        <div class="mb-4">
+
+                            <label class="form-label fw-semibold">
+                                Catatan Tambahan
+                            </label>
+
+                            <textarea name="catatan"
+                                      class="form-control"
+                                      rows="5"
+                                      placeholder="Tambahkan detail pesanan..."></textarea>
+
+                        </div>
+
+                        <!-- Button -->
+                        <div class="d-grid">
+
+                            <button type="submit" class="btn btn-custom btn-lg">
+
+                                Submit Order
+
+                            </button>
+
+                        </div>
+
+                    </form>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<style>
+
+    .form-control,
+    .form-select{
+        border-radius: 14px;
+        border: 1px solid #E5E7EB;
+        padding: 14px;
+    }
+
+    .form-control:focus,
+    .form-select:focus{
+        border-color: #7C3AED;
+        box-shadow: 0 0 0 0.15rem rgba(124,58,237,0.2);
+    }
+
+    textarea{
+        resize: none;
+    }
+
+</style>
+
+{% endblock %}

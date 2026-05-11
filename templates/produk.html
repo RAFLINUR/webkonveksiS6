@@ -1,0 +1,196 @@
+{% extends "layout.html" %}
+
+{% block title %}
+Produk - WebKonveksi
+{% endblock %}
+
+{% block content %}
+
+<section class="py-5">
+
+    <div class="container">
+
+        <!-- Heading -->
+        <div class="text-center mb-5">
+
+            <h1 class="fw-bold">
+                Produk Konveksi Kami
+            </h1>
+
+            <p class="text-secondary">
+                Pilihan produk custom berkualitas premium untuk kebutuhan bisnis, event, komunitas, dan perusahaan.
+            </p>
+
+        </div>
+
+        <!-- Product Grid -->
+        <div class="row g-4">
+
+            <!-- Kaos -->
+            <div class="col-md-6 col-lg-3">
+
+                <div class="custom-card h-100">
+
+                    <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?q=80&w=1200&auto=format&fit=crop"
+                         class="img-fluid rounded-4 mb-4 product-image">
+
+                    <h4 class="fw-bold">
+                        Kaos Sablon
+                    </h4>
+
+                    <p class="text-secondary">
+                        Kaos custom dengan bahan premium dan hasil sablon berkualitas tinggi.
+                    </p>
+
+                    <ul class="product-list">
+
+                        <li>✔ Cotton Combed</li>
+                        <li>✔ Full Custom Design</li>
+                        <li>✔ Sablon Premium</li>
+                        <li>✔ Minimal Order 12 pcs</li>
+
+                    </ul>
+
+                    <a href="/order" class="btn btn-custom w-100 mt-3">
+
+                        Order Sekarang
+
+                    </a>
+
+                </div>
+
+            </div>
+
+            <!-- Totebag -->
+            <div class="col-md-6 col-lg-3">
+
+                <div class="custom-card h-100">
+
+                    <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?q=80&w=1200&auto=format&fit=crop"
+                         class="img-fluid rounded-4 mb-4 product-image">
+
+                    <h4 class="fw-bold">
+                        Totebag
+                    </h4>
+
+                    <p class="text-secondary">
+                        Totebag custom modern untuk merchandise, event, dan branding usaha.
+                    </p>
+
+                    <ul class="product-list">
+
+                        <li>✔ Bahan Tebal</li>
+                        <li>✔ Custom Printing</li>
+                        <li>✔ Design Bebas</li>
+                        <li>✔ Cocok Untuk Event</li>
+
+                    </ul>
+
+                    <a href="/order" class="btn btn-custom w-100 mt-3">
+
+                        Order Sekarang
+
+                    </a>
+
+                </div>
+
+            </div>
+
+            <!-- Polo -->
+            <div class="col-md-6 col-lg-3">
+
+                <div class="custom-card h-100">
+
+                    <img src="https://images.unsplash.com/photo-1503341504253-dff4815485f1?q=80&w=1200&auto=format&fit=crop"
+                         class="img-fluid rounded-4 mb-4 product-image">
+
+                    <h4 class="fw-bold">
+                        Polo Bordir
+                    </h4>
+
+                    <p class="text-secondary">
+                        Polo shirt elegan dengan bordir logo berkualitas tinggi.
+                    </p>
+
+                    <ul class="product-list">
+
+                        <li>✔ Bordir Premium</li>
+                        <li>✔ Bahan Nyaman</li>
+                        <li>✔ Cocok Untuk Kantor</li>
+                        <li>✔ Jahitan Rapi</li>
+
+                    </ul>
+
+                    <a href="/order" class="btn btn-custom w-100 mt-3">
+
+                        Order Sekarang
+
+                    </a>
+
+                </div>
+
+            </div>
+
+            <!-- ID Card -->
+            <div class="col-md-6 col-lg-3">
+
+                <div class="custom-card h-100">
+
+                    <img src="https://images.unsplash.com/photo-1512436991641-6745cdb1723f?q=80&w=1200&auto=format&fit=crop"
+                         class="img-fluid rounded-4 mb-4 product-image">
+
+                    <h4 class="fw-bold">
+                        ID Card + Lanyard
+                    </h4>
+
+                    <p class="text-secondary">
+                        Paket ID Card dan lanyard custom untuk perusahaan dan event.
+                    </p>
+
+                    <ul class="product-list">
+
+                        <li>✔ Full Color Printing</li>
+                        <li>✔ Lanyard Custom</li>
+                        <li>✔ Design Eksklusif</li>
+                        <li>✔ Cocok Untuk Event</li>
+
+                    </ul>
+
+                    <a href="/order" class="btn btn-custom w-100 mt-3">
+
+                        Order Sekarang
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<style>
+
+    .product-image{
+        height: 220px;
+        width: 100%;
+        object-fit: cover;
+    }
+
+    .product-list{
+        list-style: none;
+        padding: 0;
+        margin: 0;
+    }
+
+    .product-list li{
+        margin-bottom: 10px;
+        color: #4B5563;
+    }
+
+</style>
+
+{% endblock %}
